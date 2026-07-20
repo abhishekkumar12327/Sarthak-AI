@@ -1,0 +1,21 @@
+[project]
+name = "farmer-copilot-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.5.8",
+    "deep-translator>=1.11.4",
+    "fastapi>=0.136.1",
+    "google-cloud-translate>=3.26.0",
+    "langchain>=1.2.15",
+    "langchain-google-genai>=4.2.2",
+    "langchain-openai>=1.2.1",
+    "langgraph>=1.1.9",
+    "pydantic>=2.13.3",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.1",
+    "sentence-transformers>=5.4.1",
+    "uvicorn>=0.46.0",
+]

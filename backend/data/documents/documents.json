@@ -1,0 +1,900 @@
+[
+  {
+    "document_name": "Aadhaar Card",
+    "needed_for_schemes": [
+      "PM-KISAN",
+      "PMFBY",
+      "Kisan Credit Card",
+      "PM Kisan Maan Dhan Yojana",
+      "e-NAM",
+      "PMKSY",
+      "Soil Health Card"
+    ],
+    "apply_online": {
+      "website": "https://myaadhaar.uidai.gov.in",
+      "steps": [
+        "Go to myaadhaar.uidai.gov.in",
+        "Click on Book Appointment",
+        "Select nearest Aadhaar Centre",
+        "Fill your name, DOB and address",
+        "Upload address proof and photo",
+        "Visit centre on appointment date",
+        "Biometric will be taken at centre"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Nearest Aadhaar Seva Kendra or Post Office",
+      "office_type": "aadhaar_centre",
+      "carry_documents": [
+        "Address Proof",
+        "DOB Proof",
+        "Passport Photo"
+      ],
+      "fees": "Free",
+      "time_taken": "5 to 10 working days for delivery"
+    },
+    "helpline": "1947"
+  },
+  {
+    "document_name": "Land Record",
+    "needed_for_schemes": [
+      "PM-KISAN",
+      "PMFBY",
+      "Kisan Credit Card",
+      "PMKSY",
+      "Soil Health Card"
+    ],
+    "apply_online": {
+      "website": "State Bhulekh Portal (each state has own portal)",
+      "steps": [
+        "Search your state name + Bhulekh on Google",
+        "Go to official state land record portal",
+        "Select your district and tehsil",
+        "Enter your name or Khasra number",
+        "View and download your land record",
+        "Print it for use"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Tehsil Office or Patwari Office",
+      "office_type": "tehsil",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Application Form"
+      ],
+      "fees": "Rs 20 to Rs 50",
+      "time_taken": "3 to 7 working days"
+    },
+    "helpline": "Contact local Patwari"
+  },
+  {
+    "document_name": "Bank Passbook",
+    "needed_for_schemes": [
+      "PM-KISAN",
+      "PMFBY",
+      "Kisan Credit Card",
+      "PM Kisan Maan Dhan Yojana",
+      "PMKSY"
+    ],
+    "apply_online": {
+      "website": "Your bank official website",
+      "steps": [
+        "Go to your bank official website",
+        "Login to net banking",
+        "Go to account section",
+        "Download account statement as PDF",
+        "Use this as bank proof"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Nearest Branch of Your Bank",
+      "office_type": "bank",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Passport Photo"
+      ],
+      "fees": "Free",
+      "time_taken": "Same day"
+    },
+    "helpline": "Your bank helpline number"
+  },
+  {
+    "document_name": "Caste Certificate",
+    "needed_for_schemes": [
+      "Dairy Entrepreneurship Development Scheme"
+    ],
+    "apply_online": {
+      "website": "State e-District Portal",
+      "steps": [
+        "Search your state name + e-district portal",
+        "Register on the portal",
+        "Select Caste Certificate service",
+        "Fill your details and family details",
+        "Upload Aadhaar and address proof",
+        "Submit and track application online"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Tehsil Office or Block Development Office",
+      "office_type": "tehsil",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Ration Card",
+        "Application Form"
+      ],
+      "fees": "Free to Rs 30",
+      "time_taken": "7 to 15 working days"
+    },
+    "helpline": "Contact local Tehsil Office"
+  },
+  {
+    "document_name": "Income Certificate",
+    "needed_for_schemes": [
+      "Agri Infrastructure Fund"
+    ],
+    "apply_online": {
+      "website": "State e-District Portal",
+      "steps": [
+        "Go to your state e-district portal",
+        "Register or login",
+        "Select Income Certificate",
+        "Fill income details and family details",
+        "Upload Aadhaar and ration card",
+        "Submit application",
+        "Download certificate when approved"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Tehsil Office or Block Office",
+      "office_type": "tehsil",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Ration Card",
+        "Application Form"
+      ],
+      "fees": "Free to Rs 30",
+      "time_taken": "7 to 15 working days"
+    },
+    "helpline": "Contact local Tehsil Office"
+  },
+  {
+    "document_name": "Farmer ID",
+    "needed_for_schemes": [
+      "PM-KISAN",
+      "PM Fasal Bima State Level"
+    ],
+    "apply_online": {
+      "website": "https://pmkisan.gov.in",
+      "steps": [
+        "Go to pmkisan.gov.in",
+        "Click on Farmer Corner",
+        "Click New Farmer Registration",
+        "Enter Aadhaar number and state",
+        "Fill all farmer details",
+        "Submit form",
+        "Farmer ID will be generated"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Nearest CSC Centre or Patwari Office",
+      "office_type": "csc_centre",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Land Record",
+        "Bank Passbook"
+      ],
+      "fees": "Free",
+      "time_taken": "1 to 3 working days"
+    },
+    "helpline": "155261"
+  },
+  {
+    "document_name": "Soil Health Card",
+    "needed_for_schemes": [
+      "Paramparagat Krishi Vikas Yojana",
+      "NMSA"
+    ],
+    "apply_online": {
+      "website": "https://soilhealth.dac.gov.in",
+      "steps": [
+        "Go to soilhealth.dac.gov.in",
+        "Click on Farmer Login",
+        "Register with Aadhaar and mobile",
+        "Request soil testing for your land",
+        "Government team will visit and collect soil",
+        "Card will be generated and sent"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Nearest Krishi Vigyan Kendra or Agriculture Office",
+      "office_type": "agriculture_office",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Land Record"
+      ],
+      "fees": "Free",
+      "time_taken": "15 to 30 working days"
+    },
+    "helpline": "1800-180-1551"
+  },
+  {
+    "document_name": "Kisan Credit Card",
+    "needed_for_schemes": [
+      "PMFBY",
+      "e-NAM"
+    ],
+    "apply_online": {
+      "website": "Your bank official website",
+      "steps": [
+        "Go to your bank website",
+        "Search for Kisan Credit Card",
+        "Click Apply Online",
+        "Fill farmer and land details",
+        "Upload Aadhaar and land record",
+        "Bank will verify and approve",
+        "Card delivered to your address"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Nearest Bank Branch",
+      "office_type": "bank",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Land Record",
+        "Passport Photo",
+        "Bank Passbook"
+      ],
+      "fees": "Free",
+      "time_taken": "7 to 15 working days"
+    },
+    "helpline": "Your bank helpline"
+  },
+  {
+    "document_name": "Ration Card",
+    "needed_for_schemes": [
+      "PM SVANidhi Rural"
+    ],
+    "apply_online": {
+      "website": "State Food Department Portal",
+      "steps": [
+        "Search your state name + ration card apply online",
+        "Go to state food department portal",
+        "Click on new ration card application",
+        "Fill family details and income details",
+        "Upload Aadhaar and address proof",
+        "Submit and note application number",
+        "Track status on same portal"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Block Development Office or Gram Panchayat",
+      "office_type": "block_office",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Address Proof",
+        "Family Photo",
+        "Application Form"
+      ],
+      "fees": "Free",
+      "time_taken": "15 to 30 working days"
+    },
+    "helpline": "1967"
+  },
+  {
+    "document_name": "Crop Sowing Certificate",
+    "needed_for_schemes": [
+      "PMFBY",
+      "Rashtriya Krishi Bima Yojana"
+    ],
+    "apply_offline": {
+      "go_to": "Local Patwari or Block Agriculture Office",
+      "office_type": "agriculture_office",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Land Record",
+        "Crop Details"
+      ],
+      "fees": "Free to Rs 20",
+      "time_taken": "2 to 5 working days"
+    },
+    "helpline": "Contact local Patwari"
+  },
+  {
+    "document_name": "Passport Photo",
+    "needed_for_schemes": [
+      "Kisan Credit Card",
+      "PM Kisan Maan Dhan Yojana"
+    ],
+    "apply_offline": {
+      "go_to": "Nearest Photo Studio",
+      "office_type": "photo_studio",
+      "carry_documents": [],
+      "fees": "Rs 50 to Rs 100",
+      "time_taken": "Same day"
+    },
+    "helpline": "Not applicable"
+  },
+  {
+    "document_name": "Age Proof",
+    "needed_for_schemes": [
+      "PM Kisan Maan Dhan Yojana"
+    ],
+    "apply_online": {
+      "website": "https://crsorgi.gov.in",
+      "steps": [
+        "Go to crsorgi.gov.in for birth certificate",
+        "Register on the portal",
+        "Search for your birth record",
+        "Download birth certificate if available",
+        "Aadhaar card or school certificate can also be used as age proof"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Gram Panchayat or Municipal Office or School",
+      "office_type": "gram_panchayat",
+      "carry_documents": [
+        "Aadhaar Card",
+        "School Leaving Certificate",
+        "Application Form"
+      ],
+      "fees": "Free to Rs 50",
+      "time_taken": "3 to 7 working days"
+    },
+    "helpline": "Contact local Gram Panchayat"
+  },
+  {
+    "document_name": "Mobile Number",
+    "needed_for_schemes": [
+      "e-NAM"
+    ],
+    "apply_online": {
+      "website": "https://www.jio.com or https://www.airtel.in",
+      "steps": [
+        "Visit any telecom operator website",
+        "Choose a prepaid or postpaid plan",
+        "Submit Aadhaar for KYC verification",
+        "SIM will be delivered or pick up from store",
+        "Activate SIM with OTP verification",
+        "Link mobile number with Aadhaar at nearest CSC"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Nearest Telecom Store or CSC Centre",
+      "office_type": "csc_centre",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Passport Photo"
+      ],
+      "fees": "Free to Rs 50 for SIM",
+      "time_taken": "Same day"
+    },
+    "helpline": "Contact your telecom operator"
+  },
+  {
+    "document_name": "Organic Farming Certificate",
+    "needed_for_schemes": [
+      "Paramparagat Krishi Vikas Yojana"
+    ],
+    "apply_online": {
+      "website": "https://pgsindia-ncof.gov.in",
+      "steps": [
+        "Go to pgsindia-ncof.gov.in",
+        "Register as farmer on PGS India portal",
+        "Join or form a local group of 5 or more farmers",
+        "Apply for organic certification under PGS scheme",
+        "Inspector will visit your farm for verification",
+        "Certificate issued after 3 year conversion period"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Nearest Krishi Vigyan Kendra or Agriculture Department Office",
+      "office_type": "agriculture_office",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Land Record",
+        "Application Form"
+      ],
+      "fees": "Free under government scheme",
+      "time_taken": "1 to 3 years for full certification"
+    },
+    "helpline": "1800-180-1551"
+  },
+  {
+    "document_name": "Project Proposal",
+    "needed_for_schemes": [
+      "RKVY"
+    ],
+    "apply_online": {
+      "website": "https://rkvy.nic.in",
+      "steps": [
+        "Go to rkvy.nic.in",
+        "Login as farmer or farmer group",
+        "Click on Submit Project Proposal",
+        "Fill project details including crop, area, investment",
+        "Upload supporting documents",
+        "Submit proposal for state agriculture department review",
+        "Track approval status online"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "District Agriculture Office or Block Agriculture Office",
+      "office_type": "agriculture_office",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Land Record",
+        "Bank Passbook",
+        "Written Project Proposal"
+      ],
+      "fees": "Free",
+      "time_taken": "15 to 30 working days for approval"
+    },
+    "helpline": "Contact District Agriculture Officer"
+  },
+  {
+    "document_name": "Business Plan",
+    "needed_for_schemes": [
+      "Agri Infrastructure Fund",
+      "Animal Husbandry Infrastructure Development Fund"
+    ],
+    "apply_online": {
+      "website": "https://agriinfra.dac.gov.in",
+      "steps": [
+        "Go to agriinfra.dac.gov.in",
+        "Register as applicant",
+        "Use business plan template available on portal",
+        "Fill project cost, revenue projections and repayment plan",
+        "Upload the completed business plan as PDF",
+        "Submit along with loan application"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Nearest Bank Branch or NABARD Office",
+      "office_type": "bank",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Land Record",
+        "Income Certificate",
+        "Written Business Plan"
+      ],
+      "fees": "Free",
+      "time_taken": "7 to 15 working days for bank review"
+    },
+    "helpline": "1800-270-0175 (NABARD)"
+  },
+  {
+    "document_name": "PAN Card",
+    "needed_for_schemes": [
+      "Kisan Vikas Patra"
+    ],
+    "apply_online": {
+      "website": "https://www.onlineservices.nsdl.com",
+      "steps": [
+        "Go to onlineservices.nsdl.com",
+        "Click on Apply Online under PAN",
+        "Select Form 49A for Indian citizens",
+        "Fill personal details and address",
+        "Upload Aadhaar, photo and signature",
+        "Pay Rs 110 online",
+        "PAN card delivered in 15 working days"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Nearest TIN Facilitation Centre or Post Office",
+      "office_type": "post_office",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Passport Photo",
+        "Address Proof",
+        "Form 49A"
+      ],
+      "fees": "Rs 110",
+      "time_taken": "15 to 20 working days"
+    },
+    "helpline": "020-27218080"
+  },
+  {
+    "document_name": "Project Report",
+    "needed_for_schemes": [
+      "Dairy Entrepreneurship Development Scheme"
+    ],
+    "apply_offline": {
+      "go_to": "Nearest NABARD Office or Bank Branch",
+      "office_type": "bank",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Land Record",
+        "Caste Certificate",
+        "Written Project Report"
+      ],
+      "fees": "Free",
+      "time_taken": "15 to 30 working days for approval"
+    },
+    "helpline": "1800-425-7735 (NABARD)"
+  },
+  {
+    "document_name": "Crop Details Form",
+    "needed_for_schemes": [
+      "Rashtriya Krishi Bima Yojana"
+    ],
+    "apply_online": {
+      "website": "https://pmfby.gov.in",
+      "steps": [
+        "Go to pmfby.gov.in",
+        "Login with Aadhaar and mobile",
+        "Click on Crop Insurance Application",
+        "Select your crop from dropdown",
+        "Enter sowing date and area in acres",
+        "Enter Khasra number from land record",
+        "Submit and save application number"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Nearest Bank Branch or CSC Centre or Patwari Office",
+      "office_type": "csc_centre",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Land Record",
+        "Bank Passbook",
+        "Crop Sowing Certificate"
+      ],
+      "fees": "Free",
+      "time_taken": "1 to 3 working days"
+    },
+    "helpline": "1800-200-7710"
+  },
+  {
+    "document_name": "State Farmer ID",
+    "needed_for_schemes": [
+      "PM Fasal Bima State Level"
+    ],
+    "apply_online": {
+      "website": "Your state agriculture department portal",
+      "steps": [
+        "Search your state name + farmer registration portal",
+        "Go to official state agriculture department website",
+        "Click on Farmer Registration",
+        "Enter Aadhaar number and mobile for OTP",
+        "Fill land details and crop details",
+        "Submit form and get State Farmer ID generated",
+        "Download and save your State Farmer ID"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Nearest CSC Centre or Block Agriculture Office",
+      "office_type": "csc_centre",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Land Record",
+        "Bank Passbook",
+        "Mobile Number"
+      ],
+      "fees": "Free",
+      "time_taken": "1 to 3 working days"
+    },
+    "helpline": "Contact State Agriculture Department"
+  },
+  {
+    "document_name": "Business Registration",
+    "description": "Official Business Registration",
+    "helpline": "Local CSC Helpline",
+    "apply_offline": {
+      "go_to": "Nearest CSC center or local authority office",
+      "office_type": "csc_centre",
+      "carry_documents": [
+        "Aadhaar Card"
+      ],
+      "fees": "Varies by state",
+      "time_taken": "Varies by state"
+    }
+  },
+  {
+    "document_name": "Electricity Bill",
+    "description": "Official Electricity Bill",
+    "helpline": "Local CSC Helpline",
+    "apply_offline": {
+      "go_to": "Nearest CSC center or local authority office",
+      "office_type": "csc_centre",
+      "carry_documents": [
+        "Aadhaar Card"
+      ],
+      "fees": "Varies by state",
+      "time_taken": "Varies by state"
+    }
+  },
+  {
+    "document_name": "Community Resolution",
+    "description": "Official Community Resolution",
+    "helpline": "Local CSC Helpline",
+    "apply_offline": {
+      "go_to": "Nearest CSC center or local authority office",
+      "office_type": "csc_centre",
+      "carry_documents": [
+        "Aadhaar Card"
+      ],
+      "fees": "Varies by state",
+      "time_taken": "Varies by state"
+    }
+  },
+  {
+    "document_name": "FPO Registration Certificate",
+    "description": "Official FPO Registration Certificate",
+    "helpline": "Local CSC Helpline",
+    "apply_offline": {
+      "go_to": "Nearest CSC center or local authority office",
+      "office_type": "csc_centre",
+      "carry_documents": [
+        "Aadhaar Card"
+      ],
+      "fees": "Varies by state",
+      "time_taken": "Varies by state"
+    }
+  },
+  {
+    "document_name": "Fisherman Identity Card",
+    "description": "Official Fisherman Identity Card",
+    "helpline": "Local CSC Helpline",
+    "apply_offline": {
+      "go_to": "Nearest CSC center or local authority office",
+      "office_type": "csc_centre",
+      "carry_documents": [
+        "Aadhaar Card"
+      ],
+      "fees": "Varies by state",
+      "time_taken": "Varies by state"
+    }
+  },
+  {
+    "document_name": "FSSAI License",
+    "description": "Official FSSAI License",
+    "helpline": "Local CSC Helpline",
+    "apply_offline": {
+      "go_to": "Nearest CSC center or local authority office",
+      "office_type": "csc_centre",
+      "carry_documents": [
+        "Aadhaar Card"
+      ],
+      "fees": "Varies by state",
+      "time_taken": "Varies by state"
+    }
+  },
+  {
+    "document_name": "Water Source Proof",
+    "description": "Official Water Source Proof",
+    "helpline": "Local CSC Helpline",
+    "apply_offline": {
+      "go_to": "Nearest CSC center or local authority office",
+      "office_type": "csc_centre",
+      "carry_documents": [
+        "Aadhaar Card"
+      ],
+      "fees": "Varies by state",
+      "time_taken": "Varies by state"
+    }
+  },
+  {
+    "document_name": "Project DPR",
+    "description": "Official Project DPR",
+    "helpline": "Local CSC Helpline",
+    "apply_offline": {
+      "go_to": "Nearest CSC center or local authority office",
+      "office_type": "csc_centre",
+      "carry_documents": [
+        "Aadhaar Card"
+      ],
+      "fees": "Varies by state",
+      "time_taken": "Varies by state"
+    }
+  },
+  {
+    "document_name": "Member List",
+    "description": "Official Member List",
+    "helpline": "Local CSC Helpline",
+    "apply_offline": {
+      "go_to": "Nearest CSC center or local authority office",
+      "office_type": "csc_centre",
+      "carry_documents": [
+        "Aadhaar Card"
+      ],
+      "fees": "Varies by state",
+      "time_taken": "Varies by state"
+    }
+  },
+  {
+    "document_name": "Building Plan",
+    "description": "Official Building Plan",
+    "helpline": "Local CSC Helpline",
+    "apply_offline": {
+      "go_to": "Nearest CSC center or local authority office",
+      "office_type": "csc_centre",
+      "carry_documents": [
+        "Aadhaar Card"
+      ],
+      "fees": "Varies by state",
+      "time_taken": "Varies by state"
+    }
+  },
+  {
+    "document_name": "Crop Loss Report",
+    "needed_for_schemes": [
+      "State Disaster Response Fund (SDRF)",
+      "PMFBY"
+    ],
+    "apply_online": {
+      "website": "State Agriculture or Revenue Portal",
+      "steps": [
+        "Visit your state agriculture or revenue portal",
+        "Search for Crop Damage Report or E-Girdawari section",
+        "Enter your land details and report the damage",
+        "An official will be assigned for field verification"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Patwari Office or Block Agriculture Office",
+      "office_type": "revenue_office",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Land Record"
+      ],
+      "fees": "Free",
+      "time_taken": "3 to 7 working days after field inspection"
+    },
+    "helpline": "Contact Local Revenue Officer or Patwari"
+  },
+  {
+    "document_name": "Disaster Claim Form",
+    "needed_for_schemes": [
+      "National Disaster Response Fund (NDRF)"
+    ],
+    "apply_online": {
+      "website": "NDMA or State Disaster Portal",
+      "steps": [
+        "Download the disaster claim form from the NDMA or state portal",
+        "Fill the form digitally or print and fill manually",
+        "Attach proof of damage such as photos or news reports",
+        "Upload and submit online if portal allows"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "District Collector Office or District Magistrate Office",
+      "office_type": "district_office",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Bank Passbook",
+        "Land Record",
+        "Photos of Crop Damage"
+      ],
+      "fees": "Free",
+      "time_taken": "Varies based on damage assessment schedule"
+    },
+    "helpline": "1070 (National Disaster Helpline)"
+  },
+  {
+    "document_name": "Gram Panchayat Certificate",
+    "needed_for_schemes": [
+      "Bihar Krishi Input Anudan Yojana"
+    ],
+    "apply_online": {
+      "website": "Not Available Online",
+      "steps": [
+        "This document is issued offline by the Mukhiya or Sarpanch",
+        "Visit the Gram Panchayat office and request the certificate"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Village Panchayat Office",
+      "office_type": "gram_panchayat",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Written request describing crop loss"
+      ],
+      "fees": "Free",
+      "time_taken": "1 to 3 working days"
+    },
+    "helpline": "Contact Village Sarpanch or Mukhiya"
+  },
+  {
+    "document_name": "PMFBY Claim Form",
+    "needed_for_schemes": [
+      "PMFBY"
+    ],
+    "apply_online": {
+      "website": "https://pmfby.gov.in",
+      "steps": [
+        "Visit pmfby.gov.in or download the Crop Insurance App",
+        "Click on Report Crop Loss under Farmer Corner",
+        "Enter your application number or Aadhaar number",
+        "Provide disaster details including date type and upload photos",
+        "Submit the claim within 72 hours of crop damage"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Insurance Company Office or Bank Branch where policy was taken",
+      "office_type": "bank",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Crop Insurance Policy Document",
+        "Bank Passbook"
+      ],
+      "fees": "Free",
+      "time_taken": "Must be filed within 72 hours of damage"
+    },
+    "helpline": "1800-200-7710 (PMFBY Helpline)"
+  },
+  {
+    "document_name": "SHG Membership Card",
+    "needed_for_schemes": [
+      "Mahila Kisan Sashaktikaran Pariyojana"
+    ],
+    "apply_online": {
+      "website": "Not available online",
+      "steps": [
+        "Registration is done through Self Help Groups under NRLM",
+        "Contact your village Block Development Office for SHG details"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Village Organization or Block SRLM Office",
+      "office_type": "block_office",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Passport Photo"
+      ],
+      "fees": "Free",
+      "time_taken": "15 to 30 working days"
+    },
+    "helpline": "Contact Local SHG Leader or Block SRLM"
+  },
+  {
+    "document_name": "Pattadar Passbook",
+    "needed_for_schemes": [
+      "Rythu Bandhu"
+    ],
+    "apply_online": {
+      "website": "Dharani Portal (Telangana)",
+      "steps": [
+        "Visit Dharani portal",
+        "Search your land details using survey number",
+        "Apply for mutation or passbook issuance",
+        "Book slot for Tahsildar office visit"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Tahsildar Office or Mandal Revenue Office",
+      "office_type": "revenue_office",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Registered Sale Deed"
+      ],
+      "fees": "Statutory fees apply",
+      "time_taken": "15 to 45 working days"
+    },
+    "helpline": "Dharani Helpline Telangana"
+  },
+  {
+    "document_name": "Residence Certificate",
+    "needed_for_schemes": [
+      "KALIA Scheme"
+    ],
+    "apply_online": {
+      "website": "State e-District Portal",
+      "steps": [
+        "Login to your state e-District Portal",
+        "Select Residence Certificate service",
+        "Fill details and upload Aadhaar and utility bill",
+        "Submit and download when approved"
+      ]
+    },
+    "apply_offline": {
+      "go_to": "Tehsil Office",
+      "office_type": "tehsil",
+      "carry_documents": [
+        "Aadhaar Card",
+        "Voter ID",
+        "Electricity Bill"
+      ],
+      "fees": "Rs 20 to Rs 30",
+      "time_taken": "7 to 15 working days"
+    },
+    "helpline": "Contact Local Tehsil Office"
+  }
+]

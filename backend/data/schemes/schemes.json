@@ -1,0 +1,2072 @@
+[
+  {
+    "scheme_name": "PM-KISAN",
+    "benefit": "Rs 6000 per year in 3 installments of Rs 2000",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": true,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "Income tax payers, Govt employees Grade 1+, pensioners over Rs 10000/month, constitutional post holders"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook"
+    ],
+    "apply_online": "https://pmkisan.gov.in",
+    "apply_offline": "Nearest CSC Centre or Patwari Office",
+    "apply_steps": {
+      "online": [
+        "Visit pmkisan.gov.in",
+        "Click on \"New Farmer Registration\" under Farmers Corner",
+        "Enter Aadhaar number and solve captcha",
+        "Fill out the form with personal and land details",
+        "Submit and note down the registration ID"
+      ],
+      "offline": [
+        "Visit your nearest CSC (Common Service Centre) or Patwari office",
+        "Carry your Aadhaar card, Bank Passbook, and Land records",
+        "The CSC operator will fill the online form for you",
+        "Pay the nominal CSC fee and collect the receipt"
+      ]
+    }
+  },
+  {
+    "scheme_name": "PMFBY",
+    "benefit": "Full crop insurance at 2% premium kharif, 1.5% rabi, 5% commercial crops",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "paddy",
+        "wheat",
+        "maize",
+        "bajra",
+        "groundnut",
+        "soybean",
+        "mustard",
+        "gram",
+        "kharif",
+        "rabi",
+        "oilseeds"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Crop Sowing Certificate"
+    ],
+    "apply_online": "https://pmfby.gov.in",
+    "apply_offline": "Nearest Bank or CSC Centre",
+    "apply_steps": {
+      "online": [
+        "Visit pmfby.gov.in",
+        "Click on \"Farmer Corner\" to log in or register",
+        "Enter crop details and upload land records",
+        "Pay the premium amount online (2% for Kharif, 1.5% for Rabi)",
+        "Download the insurance receipt"
+      ],
+      "offline": [
+        "Visit your nearest commercial bank branch or CSC",
+        "Fill out the PMFBY insurance application form",
+        "Submit a copy of your Land Record, Aadhaar, and Crop Sowing Certificate",
+        "Pay the premium in cash or via account deduction"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Kisan Credit Card",
+    "benefit": "Crop loan up to Rs 3 lakh at 4% effective interest rate",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 75,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "Age above 75 without co-borrower"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Passport Photo"
+    ],
+    "apply_online": "https://fasalrin.gov.in",
+    "apply_offline": "Nearest Bank Branch",
+    "apply_steps": {
+      "online": [
+        "Visit your respective bank's official website (e.g., SBI, PNB, HDFC)",
+        "Search for \"Kisan Credit Card\" in the agriculture loans section",
+        "Click on \"Apply Online\" and fill the application form",
+        "Upload Aadhaar Card, Land Record, Bank Passbook, Passport Photo and submit the application"
+      ],
+      "offline": [
+        "Visit the bank branch where you have a saving account",
+        "Ask for the KCC (Kisan Credit Card) application form",
+        "Fill the form and attach photocopies of Aadhaar Card, Land Record, Bank Passbook, Passport Photo",
+        "The bank will verify land records and issue the KCC limit"
+      ]
+    }
+  },
+  {
+    "scheme_name": "PM Kisan Maan Dhan Yojana",
+    "benefit": "Pension Rs 3000 per month after age 60 with government matching contribution",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 4.94,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": true,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 40,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "Income tax payers, NPS/EPFO members, land above 2 hectares"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Age Proof"
+    ],
+    "apply_online": "https://maandhan.in",
+    "apply_offline": "Nearest CSC Centre",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://maandhan.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook, Age Proof and submit"
+      ],
+      "offline": [
+        "Visit the Nearest CSC Centre",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook, Age Proof",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "e-NAM",
+    "benefit": "Online pan-India market access for better crop price discovery",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Passbook",
+      "Mobile Number"
+    ],
+    "apply_online": "https://enam.gov.in",
+    "apply_offline": "Nearest APMC Mandi",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://enam.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Bank Passbook, Mobile Number and submit"
+      ],
+      "offline": [
+        "Visit the Nearest APMC Mandi",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Bank Passbook, Mobile Number",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "PMKSY Har Khet Ko Pani",
+    "benefit": "Assured irrigation to every field through canal and groundwater expansion",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook"
+    ],
+    "apply_online": "https://pmksy.gov.in",
+    "apply_offline": "District Irrigation Department",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://pmksy.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook and submit"
+      ],
+      "offline": [
+        "Visit the District Irrigation Department",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "PMKSY More Crop Per Drop",
+    "benefit": "Technical and financial support for micro irrigation and water efficiency",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "SC ST get priority"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook"
+    ],
+    "apply_online": "https://pmksy.gov.in",
+    "apply_offline": "Block Agriculture Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://pmksy.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook and submit"
+      ],
+      "offline": [
+        "Visit the Block Agriculture Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Soil Health Card",
+    "benefit": "Free soil testing with crop-wise fertilizer recommendations",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record"
+    ],
+    "apply_online": "https://soilhealth.dac.gov.in",
+    "apply_offline": "Nearest Krishi Vigyan Kendra",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://soilhealth.dac.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record and submit"
+      ],
+      "offline": [
+        "Visit the Nearest Krishi Vigyan Kendra",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Paramparagat Krishi Vikas Yojana",
+    "benefit": "Rs 50000 per hectare for 3 years for organic farming cluster",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "organic"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "Must join 50 acre cluster group"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Organic Farming Certificate"
+    ],
+    "apply_online": "https://pgsindia-ncof.gov.in",
+    "apply_offline": "District Agriculture Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://pgsindia-ncof.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook, Organic Farming Certificate and submit"
+      ],
+      "offline": [
+        "Visit the District Agriculture Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook, Organic Farming Certificate",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "RKVY",
+    "benefit": "Agriculture infrastructure and modernization funding through state plans",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Project Proposal"
+    ],
+    "apply_online": "https://rkvy.nic.in",
+    "apply_offline": "State Agriculture Department",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://rkvy.nic.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook, Project Proposal and submit"
+      ],
+      "offline": [
+        "Visit the State Agriculture Department",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook, Project Proposal",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "National Food Security Mission",
+    "benefit": "Seeds fertilizers and technical support for food crop production",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "Uttar Pradesh",
+        "Bihar",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Rajasthan",
+        "Karnataka",
+        "West Bengal",
+        "Andhra Pradesh",
+        "Telangana",
+        "Gujarat",
+        "Odisha",
+        "Assam",
+        "Jharkhand",
+        "Chhattisgarh",
+        "Punjab",
+        "Haryana"
+      ],
+      "crop_type": [
+        "rice",
+        "wheat",
+        "pulses",
+        "coarse cereals",
+        "paddy"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "Only selected states notified crops"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook"
+    ],
+    "apply_online": "https://nfsm.gov.in",
+    "apply_offline": "Block Agriculture Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://nfsm.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook and submit"
+      ],
+      "offline": [
+        "Visit the Block Agriculture Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Agri Infrastructure Fund",
+    "benefit": "Loan Rs 1 crore to Rs 2 crore at 3% interest subvention for cold storage warehouse",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "Must be farmer FPO cooperative or agri entrepreneur"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Business Plan",
+      "Income Certificate"
+    ],
+    "apply_online": "https://agriinfra.dac.gov.in",
+    "apply_offline": "Nearest Bank or NABARD Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://agriinfra.dac.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook, Business Plan, Income Certificate and submit"
+      ],
+      "offline": [
+        "Visit the Nearest Bank or NABARD Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook, Business Plan, Income Certificate",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Kisan Vikas Patra",
+    "benefit": "Investment doubles in 115 months with guaranteed government-backed returns",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "PAN Card",
+      "Bank Passbook"
+    ],
+    "apply_online": "https://www.indiapost.gov.in",
+    "apply_offline": "Nearest Post Office or Bank",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://www.indiapost.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, PAN Card, Bank Passbook and submit"
+      ],
+      "offline": [
+        "Visit the Nearest Post Office or Bank",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, PAN Card, Bank Passbook",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "MIDH",
+    "benefit": "Subsidy up to 50 percent for horticulture development planting and post harvest",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "fruits",
+        "vegetables",
+        "flowers",
+        "spices"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "Only horticulture crops"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook"
+    ],
+    "apply_online": "https://midh.gov.in",
+    "apply_offline": "District Horticulture Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://midh.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook and submit"
+      ],
+      "offline": [
+        "Visit the District Horticulture Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "NMSA",
+    "benefit": "Support for sustainable and climate resilient agriculture practices",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook"
+    ],
+    "apply_online": "https://nmsa.dac.gov.in",
+    "apply_offline": "District Agriculture Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://nmsa.dac.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook and submit"
+      ],
+      "offline": [
+        "Visit the District Agriculture Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Sub Mission on Agroforestry",
+    "benefit": "Financial support and planting material subsidy for trees on farmland",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "tree farming"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook"
+    ],
+    "apply_online": "https://agricoop.nic.in",
+    "apply_offline": "District Agriculture Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://agricoop.nic.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook and submit"
+      ],
+      "offline": [
+        "Visit the District Agriculture Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Dairy Entrepreneurship Development Scheme",
+    "benefit": "25 to 33 percent subsidy for dairy setup SC ST get 33 percent",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "dairy farming"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Caste Certificate",
+      "Project Report"
+    ],
+    "apply_online": "https://dahd.nic.in",
+    "apply_offline": "District Animal Husbandry Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://dahd.nic.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook, Caste Certificate, Project Report and submit"
+      ],
+      "offline": [
+        "Visit the District Animal Husbandry Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook, Caste Certificate, Project Report",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Animal Husbandry Infrastructure Development Fund",
+    "benefit": "Loan up to Rs 50 crore at 3% interest subvention for livestock infrastructure",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "livestock farming"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "Must be farmer FPO or cooperative"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Business Plan"
+    ],
+    "apply_online": "https://ahidf.udyamimitra.in",
+    "apply_offline": "Nearest NABARD Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://ahidf.udyamimitra.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook, Business Plan and submit"
+      ],
+      "offline": [
+        "Visit the Nearest NABARD Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook, Business Plan",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "PM SVANidhi Rural",
+    "benefit": "Micro loan up to Rs 10000 for small marginal farmers below poverty line",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 2.47,
+      "income_max": 150000,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "Income above Rs 1.5 lakh land above 1 hectare"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Passbook",
+      "Ration Card"
+    ],
+    "apply_online": "https://pmsvanidhi.mohua.gov.in",
+    "apply_offline": "Nearest CSC Centre or Bank",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://pmsvanidhi.mohua.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Bank Passbook, Ration Card and submit"
+      ],
+      "offline": [
+        "Visit the Nearest CSC Centre or Bank",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Bank Passbook, Ration Card",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Rashtriya Krishi Bima Yojana",
+    "benefit": "Comprehensive crop insurance covering all losses for food crops and oilseeds",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "Andhra Pradesh",
+        "Telangana",
+        "Karnataka",
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Rajasthan",
+        "Uttar Pradesh",
+        "Bihar",
+        "Odisha",
+        "West Bengal"
+      ],
+      "crop_type": [
+        "food crops",
+        "oilseeds",
+        "paddy",
+        "wheat",
+        "maize",
+        "pulses"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "Only selected states notified crops"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Crop Details Form"
+    ],
+    "apply_online": "https://agri-insurance.gov.in",
+    "apply_offline": "Nearest Bank or Agriculture Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://agri-insurance.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook, Crop Details Form and submit"
+      ],
+      "offline": [
+        "Visit the Nearest Bank or Agriculture Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook, Crop Details Form",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Pradhan Mantri Matsya Sampada Yojana",
+    "benefit": "40 to 60 percent subsidy for fisheries development SC ST women get 60 percent",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "fisheries",
+        "aquaculture"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "Only fisheries aquaculture activities"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Passbook",
+      "Fisherman Identity Card",
+      "Project Report"
+    ],
+    "apply_online": "https://pmmsy.dof.gov.in",
+    "apply_offline": "District Fisheries Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://pmmsy.dof.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Bank Passbook, Fisherman Identity Card, Project Report and submit"
+      ],
+      "offline": [
+        "Visit the District Fisheries Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Bank Passbook, Fisherman Identity Card, Project Report",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "National Beekeeping and Honey Mission",
+    "benefit": "Subsidy up to 80 percent for beekeeping equipment training and infrastructure",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Passbook",
+      "Land Record"
+    ],
+    "apply_online": "https://nbb.gov.in",
+    "apply_offline": "District Horticulture Office or KVK",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://nbb.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Bank Passbook, Land Record and submit"
+      ],
+      "offline": [
+        "Visit the District Horticulture Office or KVK",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Bank Passbook, Land Record",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Central Silk Board Scheme",
+    "benefit": "Subsidy and training for sericulture and silk production with input support",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "mulberry",
+        "non-mulberry"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "Only sericulture farmers"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook"
+    ],
+    "apply_online": "https://csb.gov.in",
+    "apply_offline": "Nearest Sericulture Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://csb.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook and submit"
+      ],
+      "offline": [
+        "Visit the Nearest Sericulture Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Sub Mission on Agricultural Mechanization",
+    "benefit": "50 percent subsidy on farm machinery SC ST women get up to 80 percent",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "None SC ST women get extra subsidy"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Caste Certificate"
+    ],
+    "apply_online": "https://agrimachinery.nic.in",
+    "apply_offline": "District Agriculture Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://agrimachinery.nic.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook, Caste Certificate if applicable and submit"
+      ],
+      "offline": [
+        "Visit the District Agriculture Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook, Caste Certificate if applicable",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "PM Kusum Solar Pump Scheme",
+    "benefit": "90 percent subsidy on solar pumps for irrigation replacing diesel pumps",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Electricity Bill"
+    ],
+    "apply_online": "https://mnre.gov.in",
+    "apply_offline": "State Energy Development Agency",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://mnre.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook, Electricity Bill and submit"
+      ],
+      "offline": [
+        "Visit the State Energy Development Agency",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook, Electricity Bill",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Drip Irrigation Subsidy Scheme",
+    "benefit": "55 to 75 percent subsidy on drip and sprinkler systems SC ST get 75 percent",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "None SC ST get higher subsidy"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Water Source Proof"
+    ],
+    "apply_online": "https://pmksy.gov.in",
+    "apply_offline": "District Agriculture or Horticulture Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://pmksy.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook, Water Source Proof and submit"
+      ],
+      "offline": [
+        "Visit the District Agriculture or Horticulture Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook, Water Source Proof",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "FPO Promotion and Formation Scheme",
+    "benefit": "Rs 15 lakh equity grant and Rs 18 lakh credit guarantee per FPO",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "Minimum 300 farmer members plains 100 for hills"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "FPO Registration Certificate",
+      "Bank Passbook",
+      "Member List"
+    ],
+    "apply_online": "https://sfacindia.com",
+    "apply_offline": "NABARD or SFAC Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://sfacindia.com",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, FPO Registration Certificate, Bank Passbook, Member List and submit"
+      ],
+      "offline": [
+        "Visit the NABARD or SFAC Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, FPO Registration Certificate, Bank Passbook, Member List",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Gramin Bhandaran Yojana",
+    "benefit": "25 to 33 percent subsidy for rural storage godown SC ST cooperatives get 33 percent",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "None SC ST cooperatives get higher subsidy"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Building Plan"
+    ],
+    "apply_online": "https://www.nabard.org",
+    "apply_offline": "Nearest NABARD Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://www.nabard.org",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook, Building Plan and submit"
+      ],
+      "offline": [
+        "Visit the Nearest NABARD Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook, Building Plan",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Poultry Vikas Yojana",
+    "benefit": "25 percent capital subsidy up to Rs 25 lakh for poultry farm setup",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "poultry farming"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Project Report"
+    ],
+    "apply_online": "https://dahd.nic.in",
+    "apply_offline": "District Animal Husbandry Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://dahd.nic.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook, Project Report and submit"
+      ],
+      "offline": [
+        "Visit the District Animal Husbandry Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook, Project Report",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "National Mission on Oilseeds and Oil Palm",
+    "benefit": "Seed kits training and subsidy up to Rs 10000 per hectare for oilseeds",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "oilseeds",
+        "oil palm",
+        "groundnut",
+        "soybean",
+        "mustard",
+        "sunflower"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook"
+    ],
+    "apply_online": "https://nmoop.gov.in",
+    "apply_offline": "Block Agriculture Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://nmoop.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook and submit"
+      ],
+      "offline": [
+        "Visit the Block Agriculture Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Cold Chain Development Scheme",
+    "benefit": "35 percent subsidy on cold chain infrastructure up to Rs 10 crore",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "perishable crops",
+        "fruits",
+        "vegetables",
+        "flowers"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Business Registration",
+      "Bank Passbook",
+      "Project DPR"
+    ],
+    "apply_online": "https://mofpi.gov.in",
+    "apply_offline": "State Horticulture Mission Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://mofpi.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Business Registration, Bank Passbook, Project DPR and submit"
+      ],
+      "offline": [
+        "Visit the State Horticulture Mission Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Business Registration, Bank Passbook, Project DPR",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "PM Formalization of Micro Food Processing Enterprises",
+    "benefit": "35 percent credit linked subsidy up to Rs 10 lakh for food processing unit",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "Must be existing micro food processing enterprise"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Passbook",
+      "FSSAI License",
+      "Business Plan"
+    ],
+    "apply_online": "https://pmfme.mofpi.gov.in",
+    "apply_offline": "District Resource Person or State Nodal Agency",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://pmfme.mofpi.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Bank Passbook, FSSAI License, Business Plan and submit"
+      ],
+      "offline": [
+        "Visit the District Resource Person or State Nodal Agency",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Bank Passbook, FSSAI License, Business Plan",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Bamboo Mission",
+    "benefit": "Subsidy up to Rs 120 per plant for bamboo cultivation and value chain",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "bamboo farming"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook"
+    ],
+    "apply_online": "https://nbm.nic.in",
+    "apply_offline": "District Forest or Agriculture Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://nbm.nic.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook and submit"
+      ],
+      "offline": [
+        "Visit the District Forest or Agriculture Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Seed Village Programme",
+    "benefit": "Free certified seeds and training for seed production and multiplication",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "food crops",
+        "paddy",
+        "wheat",
+        "pulses",
+        "oilseeds"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook"
+    ],
+    "apply_online": "https://seednet.gov.in",
+    "apply_offline": "Block Agriculture Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://seednet.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook and submit"
+      ],
+      "offline": [
+        "Visit the Block Agriculture Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Custom Hiring Centre Scheme",
+    "benefit": "40 to 80 percent subsidy for farm equipment hiring centre SC ST get 80 percent",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "None SC ST get higher subsidy"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Business Plan"
+    ],
+    "apply_online": "https://agrimachinery.nic.in",
+    "apply_offline": "District Agriculture Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://agrimachinery.nic.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook, Business Plan and submit"
+      ],
+      "offline": [
+        "Visit the District Agriculture Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook, Business Plan",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Watershed Development Fund",
+    "benefit": "Financial support up to Rs 12000 per hectare for water harvesting and watershed management",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "None"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Community Resolution"
+    ],
+    "apply_online": "https://dolr.gov.in",
+    "apply_offline": "District Rural Development Office",
+    "apply_steps": {
+      "online": [
+        "Visit the official portal at https://dolr.gov.in",
+        "Register using your mobile number and Aadhaar",
+        "Fill out the application form with your details",
+        "Upload Aadhaar Card, Land Record, Bank Passbook, Community Resolution and submit"
+      ],
+      "offline": [
+        "Visit the District Rural Development Office",
+        "Request the application form for this scheme",
+        "Fill the form completely and attach photocopies of Aadhaar Card, Land Record, Bank Passbook, Community Resolution",
+        "Submit the form to the concerned officer and collect the acknowledgment slip"
+      ]
+    }
+  },
+  {
+    "scheme_name": "State Disaster Response Fund (SDRF)",
+    "benefit": "Direct cash compensation up to Rs 6800 per hectare for crop loss due to flood drought cyclone hailstorm or other natural disaster",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "Only for officially notified natural disasters with 33 percent or more crop damage"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Crop Loss Report"
+    ],
+    "apply_online": "State Disaster Management Authority Portal",
+    "apply_offline": "Nearest Tehsil Office or Block Development Office",
+    "apply_steps": {
+      "online": [
+        "Visit your state disaster management or agriculture portal",
+        "Click on Report Crop Loss or SDRF Claim section",
+        "Enter Aadhaar land details and extent of crop damage",
+        "Upload photos of damaged crop if required",
+        "Submit and note the application reference number"
+      ],
+      "offline": [
+        "Visit your nearest Tehsil Office or Block Development Office",
+        "Submit a written application stating crop loss due to natural disaster",
+        "Attach Aadhaar Card Land Record and Bank Passbook copies",
+        "A Patwari or agriculture officer will visit your field to verify damage",
+        "Compensation will be credited directly to your bank account after verification"
+      ]
+    }
+  },
+  {
+    "scheme_name": "National Disaster Response Fund (NDRF)",
+    "benefit": "Additional central government compensation for severe crop loss due to calamities of severe nature like massive floods earthquakes and cyclones",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "Only when state SDRF funds are insufficient and central government declares severe calamity"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Disaster Claim Form"
+    ],
+    "apply_online": "NDMA Portal or State Agriculture Portal",
+    "apply_offline": "District Collector Office or District Magistrate Office",
+    "apply_steps": {
+      "online": [
+        "Visit the NDMA portal or your state agriculture portal",
+        "Register your crop loss claim with Aadhaar and land details",
+        "Provide details of the disaster including date type and extent of damage",
+        "Upload necessary documents and submit the claim"
+      ],
+      "offline": [
+        "Visit the District Collector or District Magistrate office",
+        "Submit a disaster claim form with Aadhaar Land Record and Bank details",
+        "Government teams will conduct joint damage assessment in your area",
+        "Assistance will be provided via Direct Benefit Transfer to your bank account"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Bihar Krishi Input Anudan Yojana",
+    "benefit": "Rs 6800 per hectare for rainfed crop loss and Rs 13500 per hectare for irrigated crop loss due to flood drought or hailstorm in Bihar",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 4.94,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "Bihar"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "Maximum 2 hectares per farmer and only for notified disaster affected blocks in Bihar"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook",
+      "Gram Panchayat Certificate"
+    ],
+    "apply_online": "https://dbtagriculture.bihar.gov.in",
+    "apply_offline": "Kisan Salahkar or Block Agriculture Office in Bihar",
+    "apply_steps": {
+      "online": [
+        "Visit https://dbtagriculture.bihar.gov.in",
+        "Click on Krishi Input Anudan application link",
+        "Enter your 13 digit farmer registration number",
+        "Fill in the details of the damaged crop and area affected",
+        "Upload Aadhaar Card Land Record Bank Passbook and submit"
+      ],
+      "offline": [
+        "Contact your village Kisan Salahkar or visit Block Agriculture Office",
+        "Request the Krishi Input Anudan application form",
+        "Fill the form and attach Aadhaar LPC Land Possession Certificate and Bank Passbook",
+        "Submit the form for verification by the Agriculture Coordinator"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Mahila Kisan Sashaktikaran Pariyojana",
+    "benefit": "Training capacity building and resource support for women farmers through Self Help Groups",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "female",
+      "must_own_land": false,
+      "exclusions": "Only for women farmers"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Passbook",
+      "SHG Membership Card"
+    ],
+    "apply_online": "https://nrlm.gov.in",
+    "apply_offline": "Block SRLM Office or Village Organization",
+    "apply_steps": {
+      "online": [
+        "Visit nrlm.gov.in or state SRLM portal",
+        "Navigate to MKSP section",
+        "Register through a Women Self Help Group",
+        "Submit application with SHG details"
+      ],
+      "offline": [
+        "Visit Block Development Office or SRLM office",
+        "Join an existing Women SHG or form a new one",
+        "Submit application via the SHG to the Village Organization",
+        "Get verified by the community resource person"
+      ]
+    }
+  },
+  {
+    "scheme_name": "Rythu Bandhu",
+    "benefit": "Rs 5000 per acre per season investment support for purchase of inputs like seeds and fertilizers",
+    "eligibility": {
+      "land_size_min": 0.1,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "Telangana"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": true,
+      "exclusions": "Only for pattadar landowners in Telangana"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Pattadar Passbook",
+      "Bank Passbook"
+    ],
+    "apply_online": "https://rythubandhu.telangana.gov.in",
+    "apply_offline": "Mandal Agriculture Officer",
+    "apply_steps": {
+      "online": [
+        "Visit rythubandhu.telangana.gov.in",
+        "Check status using Aadhaar and Pattadar passbook number",
+        "If not enrolled fill out the new enrollment form",
+        "Upload documents and submit"
+      ],
+      "offline": [
+        "Visit Mandal Agriculture Office",
+        "Submit Aadhaar Pattadar Passbook and Bank details",
+        "Fill the Rythu Bandhu application form",
+        "Wait for verification by agriculture extension officer"
+      ]
+    }
+  },
+  {
+    "scheme_name": "KALIA Scheme",
+    "benefit": "Rs 4000 per year financial assistance for small and marginal farmers in Odisha",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 4.94,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": true,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "Odisha"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "Medium and large farmers excluded. Income tax payers excluded."
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Bank Passbook",
+      "Land Record",
+      "Residence Certificate"
+    ],
+    "apply_online": "https://kalia.odisha.gov.in",
+    "apply_offline": "Gram Panchayat Office",
+    "apply_steps": {
+      "online": [
+        "Visit kalia.odisha.gov.in",
+        "Click on Apply Online",
+        "Enter Aadhaar to verify eligibility",
+        "Fill out the application form and submit"
+      ],
+      "offline": [
+        "Visit your Gram Panchayat office",
+        "Collect the KALIA scheme application form",
+        "Fill it and attach required documents",
+        "Submit at the GP office"
+      ]
+    }
+  },
+  {
+    "scheme_name": "NSFDC Agriculture Loan",
+    "benefit": "Concessional interest rate term loans for agriculture and allied activities for SC farmers",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 300000,
+      "income_tax_payer_excluded": false,
+      "caste": [
+        "SC"
+      ],
+      "state": [
+        "all"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 60,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "Only for Scheduled Caste individuals with family income below 3 lakhs"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Caste Certificate",
+      "Income Certificate",
+      "Bank Passbook"
+    ],
+    "apply_online": "https://nsfdc.nic.in",
+    "apply_offline": "State Channelizing Agency or District Social Welfare Office",
+    "apply_steps": {
+      "online": [
+        "Visit nsfdc.nic.in",
+        "Navigate to loan application section",
+        "Register and fill out the form",
+        "Upload Caste Income and Aadhaar documents and submit"
+      ],
+      "offline": [
+        "Visit District Social Welfare Office or local SCA branch",
+        "Request the NSFDC loan application form",
+        "Submit filled form with caste and income proofs",
+        "Wait for project assessment and approval"
+      ]
+    }
+  },
+  {
+    "scheme_name": "YSR Rythu Bharosa",
+    "benefit": "Rs 13500 per farmer family per year financial assistance including PM-KISAN component",
+    "eligibility": {
+      "land_size_min": 0,
+      "land_size_max": 999,
+      "income_max": 999999999,
+      "income_tax_payer_excluded": true,
+      "caste": [
+        "all"
+      ],
+      "state": [
+        "Andhra Pradesh"
+      ],
+      "crop_type": [
+        "all"
+      ],
+      "age_min": 18,
+      "age_max": 99,
+      "gender": "all",
+      "must_own_land": false,
+      "exclusions": "Income tax payers and government employees excluded"
+    },
+    "required_documents": [
+      "Aadhaar Card",
+      "Land Record",
+      "Bank Passbook"
+    ],
+    "apply_online": "https://ysrrythubharosa.ap.gov.in",
+    "apply_offline": "Village Secretariat or Grama Sachivalayam",
+    "apply_steps": {
+      "online": [
+        "Visit ysrrythubharosa.ap.gov.in",
+        "Check payment status and eligibility using Aadhaar",
+        "If eligible but not enrolled contact village volunteer"
+      ],
+      "offline": [
+        "Meet your local Village Volunteer",
+        "Provide Aadhaar bank details and land extract",
+        "Volunteer will register your details in the system",
+        "Wait for verification and approval"
+      ]
+    }
+  }
+]

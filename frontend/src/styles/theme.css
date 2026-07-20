@@ -1,0 +1,313 @@
+:root {
+  --font-size: 16px;
+  /* Color System */
+  --green-primary: #16a34a;  /* green-600 */
+  --green-dark: #166534;     /* green-800 */
+  --green-light: #f0fdf4;    /* green-50 */
+  --background: #ffffff;
+  --surface: #f9fafb;        /* gray-50 */
+  --text-primary: #111827;   /* gray-900 */
+  --text-secondary: #6b7280; /* gray-500 */
+  --border: #e5e7eb;         /* gray-200 */
+  --success: #22c55e;        /* green-500 */
+  --warning: #eab308;        /* yellow-500 */
+  --error: #ef4444;          /* red-500 */
+  
+  --radius: 12px;
+  --radius-button: 24px;
+}
+
+/* Light mode is primary for farmers */
+body {
+  background: var(--background);
+  color: var(--text-primary);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --radius-lg: var(--radius);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+  }
+
+
+
+  h1, h2, h3 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+  }
+}
+
+/* PERFORMANCE-OPTIMIZED ANIMATIONS */
+
+/* Gradient shimmer for headings */
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+/* Status indicator pulse */
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(74, 222, 128, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0);
+  }
+}
+
+/* Loading wheat grain bounce */
+@keyframes grain-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Floating particles */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+/* Mic recording pulse */
+@keyframes mic-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(239, 68, 68, 0);
+  }
+}
+
+/* CSS-ONLY ENTRY ANIMATIONS */
+
+/* Message bubble slide-in */
+.msg-enter {
+  animation: msg-slide-in 0.3s ease-out both;
+}
+
+@keyframes msg-slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hero section fade-in */
+.hero-fade-in {
+  animation: hero-enter 0.6s ease-out both;
+}
+
+@keyframes hero-enter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Feature cards stagger entry */
+.feature-card-enter {
+  animation: card-enter 0.5s ease-out both;
+}
+
+@keyframes card-enter {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Suggestions fade in */
+.suggestions-fade-in {
+  animation: suggestions-enter 0.4s ease-out 0.6s both;
+}
+
+@keyframes suggestions-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Loading step sequential reveal */
+.loading-step {
+  opacity: 0;
+  animation: step-reveal 0.4s ease-out forwards;
+}
+
+@keyframes step-reveal {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Loading text fade cycle */
+.loading-text-fade {
+  animation: text-fade 0.3s ease-in-out;
+}
+
+@keyframes text-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Guidance card expand */
+.guidance-expand {
+  animation: expand-in 0.25s ease-out both;
+}
+
+@keyframes expand-in {
+  from {
+    opacity: 0;
+    max-height: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    max-height: 500px;
+    transform: translateY(0);
+  }
+}
+
+/* Generic pulse for warnings */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+/* LEAFLET MAP DARK THEME OVERRIDES */
+
+.leaflet-container {
+  background: #0a1810 !important;
+  font-family: 'Inter', sans-serif !important;
+}
+
+.leaflet-popup-content-wrapper {
+  background: #0f1f17 !important;
+  color: var(--text-primary) !important;
+  border: 1px solid rgba(74, 222, 128, 0.2) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5) !important;
+}
+
+.leaflet-popup-content {
+  color: var(--text-primary) !important;
+  margin: 8px 12px !important;
+  font-size: 13px !important;
+}
+
+.leaflet-popup-content p {
+  color: var(--text-primary) !important;
+}
+
+.leaflet-popup-content .text-gray-600 {
+  color: var(--text-secondary) !important;
+}
+
+.leaflet-popup-content .text-gray-500 {
+  color: var(--text-muted) !important;
+}
+
+.leaflet-popup-content .text-green-600 {
+  color: var(--green-primary) !important;
+}
+
+.leaflet-popup-content .border-gray-200 {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.leaflet-popup-tip {
+  background: #0f1f17 !important;
+  border: 1px solid rgba(74, 222, 128, 0.2) !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(10, 24, 16, 0.8) !important;
+  color: var(--text-muted) !important;
+  font-size: 9px !important;
+}
+
+.leaflet-control-attribution a {
+  color: var(--green-primary) !important;
+}
+
+.leaflet-control-zoom a {
+  background: rgba(10, 24, 16, 0.9) !important;
+  color: var(--text-primary) !important;
+  border-color: rgba(74, 222, 128, 0.2) !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background: rgba(74, 222, 128, 0.15) !important;
+}
+
+/* PERFORMANCE HINTS */
+
+/* Promote animated elements to GPU layer */
+.msg-enter,
+.hero-fade-in,
+.feature-card-enter,
+.loading-step {
+  will-change: opacity, transform;
+}
+
+/* Reduce paint on scrollable areas */
+.overflow-y-auto,
+.overflow-x-auto {
+  contain: layout style;
+}
