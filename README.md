@@ -20,8 +20,6 @@ Sarthak AI is a multi-agent AI system that helps Indian farmers discover governm
 
 - **Bilingual Pipeline** — End-to-end Hindi ↔ English translation with automatic language detection.
 
-- **Zero Data Persistence** — No personal data stored. No login, no profile database, no cookies.
-
 ---
 
 ## ⚙️ Technology Stack
