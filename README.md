@@ -1,182 +1,153 @@
-# 🌾 Farmer Copilot AI
+# 🌾 Sarthak AI: Government Scheme Eligibility Copilot for Indian Farmers
 
-> AI-powered government scheme eligibility assistant for Indian farmers.  
-> Tell your story → get eligible schemes → apply instantly.
-
----
-
-## What It Does
-
-A farmer opens the app, ticks the documents they have, and asks a question like:
-
-> *"I have 2 acre land in UP, OBC category, income 45000, I grow wheat"*
-
-The system instantly shows:
-- ✅ **Eligible Schemes** — with Apply Online links and offline office info
-- ⚠️ **Missing Documents** — with step-by-step guidance to get each one (online or offline)
-- ✅ **Documents Ready** — green ticks for docs the farmer already has
-
-All eligibility is checked **programmatically** from a database — no AI guessing.  
-**No personal data is ever stored** — the farmer provides their details (location, age, gender, land, income, caste, crop) fresh in every message. No login, no profile database, no data persisted.
+Sarthak AI is a multi-agent AI system that helps Indian farmers discover government scheme eligibility through natural language — in Hindi or English, voice or text. Powered by a 7-node LangGraph pipeline with LLM-driven profile extraction, semantic scheme retrieval, and deterministic rule-based eligibility verification across **44 government schemes**.
 
 ---
 
-## Tech Stack
+## 🔑 Key Features
+
+- **Natural Language Profiling** — LLM extraction agent parses farmer queries into structured profiles, handling regional slang, unit conversions (bigha→acres, lakhs→numbers), and colloquial terms.
+
+- **Deterministic Eligibility Engine** — Rule-based verification across 9 dimensions (state, land, income, age, caste, gender, crop, ownership, tax) — zero LLM hallucination in eligibility decisions.
+
+- **Semantic Scheme Retrieval** — ChromaDB vector store with sentence-transformer embeddings for intelligent scheme matching.
+
+- **Document Intelligence** — Automatic detection of missing documents with step-by-step guidance, fees, timelines, and helplines for 37 document types.
+
+- **Offline Center Locator (Map Integration)** — Leverages browser geolocation to find the nearest physical application centers (Tehsils, CSC Centres, Banks, Post Offices, Agriculture Offices, Gram Panchayats) using the OpenStreetMap (OSM) Overpass API with automatic mirror failovers. Fetches road route geometries, driving distances, and travel times from the Open Source Routing Machine (OSRM) to show farmers exactly where to go to apply or get missing documents.
+
+- **Voice-First Interface** — Web Speech API with real-time waveform visualization, supporting Hindi and English.
+
+- **Bilingual Pipeline** — End-to-end Hindi ↔ English translation with automatic language detection.
+
+- **Zero Data Persistence** — No personal data stored. No login, no profile database, no cookies.
+
+---
+
+## ⚙️ Technology Stack
 
 | Layer | Technology |
 |-------|-----------|
-| **Frontend** | React 18 • Vite • TypeScript • TailwindCSS 4 • Zustand |
-| **Backend** | Python 3.11+ • FastAPI • LangGraph |
-| **AI/LLM** | Groq (LLaMA 3.3 70B) — profile extraction + response |
-| **Vector DB** | ChromaDB — semantic scheme search |
-| **Translation** | deep-translator + langdetect |
-| **Maps** | Leaflet + React-Leaflet (offline office locations) |
-| **Voice** | Web Speech API (Hindi + English) |
+| **Frontend** | React 18 · Vite · TypeScript · TailwindCSS 4 · Zustand |
+| **Backend** | Python 3.11+ · FastAPI · Uvicorn |
+| **AI Orchestration** | LangGraph (StateGraph) |
+| **LLM** | Groq (LLaMA 3.3 70B Versatile) |
+| **Vector DB** | ChromaDB (Persistent) |
+| **Translation** | deep-translator · langdetect |
+| **Maps & Routing** | Leaflet · React-Leaflet · OpenStreetMap (Overpass API) · OSRM (Routing API) |
+| **Voice** | Web Speech API |
 
 ---
 
-## Project Structure
+## 📁 Project Structure
 
 ```
 ├── backend/
-│   ├── main.py                  # FastAPI server (3 endpoints)
-│   ├── graph.py                 # LangGraph pipeline (7 nodes)
-│   ├── state.py                 # Shared state schema
-│   ├── config.py                # Groq API key loader
+│   ├── main.py                  # FastAPI server — 3 endpoints, CORS, rate limiting
+│   ├── graph.py                 # LangGraph pipeline — 7 nodes, conditional edges
+│   ├── state.py                 # Shared pipeline state schema
+│   ├── config.py                # Environment config loader
 │   ├── agents/
-│   │   ├── profile_agent.py     # Extracts farmer details via LLM
+│   │   ├── profile_agent.py     # LLM-based farmer profile extraction
 │   │   ├── scheme_retriever.py  # ChromaDB semantic search
-│   │   ├── eligibility_agent.py # Programmatic eligibility check
-│   │   ├── document_checker.py  # Compares owned vs required docs
-│   │   ├── missing_doc_agent.py # Fetches doc guidance from DB
-│   │   └── response_agent.py    # Generates final response
+│   │   ├── eligibility_agent.py # Rule-based eligibility — 9 criteria
+│   │   ├── document_checker.py  # Owned vs required document comparison
+│   │   ├── missing_doc_agent.py # Document guidance retrieval
+│   │   └── response_agent.py    # LLM response generation
 │   ├── data/
-│   │   ├── schemes/schemes.json   # 30+ government schemes
-│   │   └── documents/documents.json # 20 documents + apply steps
+│   │   ├── schemes/             # Government schemes with eligibility rules
+│   │   └── documents/           # Documents with application guidance
 │   ├── utils/
-│   │   ├── translator.py        # Hindi ↔ English
-│   │   ├── retriever.py         # ChromaDB search + self-check
-│   │   └── embedder.py          # Embed data into ChromaDB
+│   │   ├── translator.py        # Hindi ↔ English translation
+│   │   ├── retriever.py         # ChromaDB search with scoring
+│   │   └── embedder.py          # One-time data embedding
 │   └── vectorstore/             # ChromaDB persistent storage
 │
 ├── frontend/
 │   └── src/app/
-│       ├── App.tsx              # Router (2 active pages)
 │       ├── pages/
-│       │   ├── ChatPage.tsx     # Main AI chat interface
-│       │   └── DocumentsPage.tsx # Document guide browser
+│       │   └── ChatPage.tsx     # Main AI chat interface
 │       ├── components/
-│       │   ├── Sidebar.tsx      # Nav + document checklist
-│       │   ├── InputArea.tsx    # Text + voice input
-│       │   ├── MessageBubble.tsx # 3-section result display
+│       │   ├── InputArea.tsx    # Text + voice input with waveform
+│       │   ├── MessageBubble.tsx # Result renderer
 │       │   ├── SchemeCard.tsx   # Eligible scheme card
-│       │   ├── GuidanceCard.tsx # Online/Offline doc guidance
+│       │   ├── GuidanceCard.tsx # Document guidance card
 │       │   ├── MapComponent.tsx # Leaflet office map
-│       │   └── ...
-│       ├── services/api.ts      # Backend API calls
-│       └── utils/
-│           ├── constants.ts     # Translations + document types
-│           └── parseDocGuidance.ts # Parse doc guidance JSON
+│       │   └── LoadingBubble.tsx # Pipeline progress animation
+│       ├── services/api.ts      # Typed API layer
+│       └── store/useStore.ts    # Zustand global state
 │
-├── .env                         # GROQ_API_KEY
+├── .env                         # Environment variables
 ├── requirements.txt             # Python dependencies
-└── PRD.md                       # Product Requirements Document
+└── pyproject.toml               # Project metadata
 ```
 
 ---
 
-## Quick Start
+## 🚀 Getting Started
 
-### 1. Backend
+### 1. Prerequisites
+
+- Python 3.11+
+- Node.js 18+ and pnpm
+- Groq API Key ([console.groq.com](https://console.groq.com))
+
+### 2. Installation
 
 ```bash
-# Install dependencies
+# Clone and set up environment
+cp .env.example .env       # Add your GROQ_API_KEY
+
+# Backend
 pip install -r requirements.txt
-
-# Embed data into ChromaDB (first time only)
 cd backend
-python utils/embedder.py
-
-# Start server
+python utils/embedder.py   # First time only — embeds data into ChromaDB
 uvicorn main:app --reload --port 8000
-```
 
-### 2. Frontend
-
-```bash
+# Frontend
 cd frontend
 pnpm install
-pnpm dev
-# Opens at http://localhost:5173
-```
-
-### 3. Environment
-
-Create `.env` in project root:
-```env
-GROQ_API_KEY=gsk_your_key_here
+pnpm dev                   # Opens at http://localhost:5173
 ```
 
 ---
 
-## How the Pipeline Works
+## 🧠 Pipeline Architecture
 
 ```
-Farmer Message + Ticked Documents
-        ↓
-  1. Translation (Hindi → English)
-        ↓
-  2. Profile Agent (LLM extracts land, income, state, caste, crop)
-        ↓
-  3. Scheme Retriever (ChromaDB semantic search)
-        ↓
-  4. Eligibility Agent (Programmatic check — NO LLM)
-        ↓
-  5. Document Checker (owned docs vs required docs)
-        ↓
-  6. Missing Doc Agent (fetch guidance from DB)
-        ↓
-  7. Response Agent (LLM generates summary)
-        ↓
-  8. Response Translation (English → Hindi if needed)
-        ↓
-  Result sent to Frontend
+Farmer Query → Translation → Profile Agent (LLM) → Scheme Retriever (ChromaDB)
+    → Eligibility Agent (Rule-Based) → Document Checker → Missing Doc Agent
+    → Response Agent (LLM) → Translation → Result
 ```
 
----
-
-## API Endpoints
-
-| Method | Route | Purpose |
-|--------|-------|---------|
-| `POST` | `/query` | Main pipeline — farmer question → result |
-| `GET` | `/documents` | All documents list for Document Guide page |
-| `GET` | `/health` | Server health check |
-
----
-
-## Database
-
-**No external database.** Everything runs from two JSON files:
-
-- **`schemes.json`** — 30+ government schemes with eligibility criteria, required documents, and apply links
-- **`documents.json`** — 20 documents with step-by-step online/offline apply guidance, fees, time, and helpline numbers
+| Node | Type | Purpose |
+|------|------|---------|
+| Translation | Deterministic | Language detection + Hindi ↔ English |
+| Profile Agent | LLM | Extract structured farmer profile from natural language |
+| Scheme Retriever | Vector Search | Semantic search across scheme database |
+| Eligibility Agent | Rule-Based | 9-dimensional eligibility verification |
+| Document Checker | Deterministic | Compare owned vs required documents |
+| Missing Doc Agent | DB Lookup | Fetch guidance for missing documents |
+| Response Agent | LLM | Generate farmer-friendly result summary |
 
 ---
 
-## Features
+## 📡 API Endpoints
 
-- 🎯 **Instant Eligibility** — Programmatic check across 30+ schemes
-- 📋 **Document Guidance** — Online/Offline steps for every document
-- 🗺️ **Office Maps** — Leaflet map with GPS-based nearby offices
-- 🎤 **Voice Input** — Speak in Hindi or English
-- 🌐 **Bilingual** — Full Hindi + English support
-- 📱 **Mobile-First** — Responsive design with floating sidebar
-- 🔒 **Zero Data Storage** — No personal info stored, farmer provides details each time
-- 📊 **Structured Logging** — JSON logs for production observability
+| Method | Route | Purpose | Rate Limit |
+|--------|-------|---------|------------|
+| `POST` | `/query` | Main pipeline — farmer query → results | 10/min |
+| `GET` | `/documents` | Full document guide with apply steps | 30/min |
+| `GET` | `/health` | Server + dependency health check | — |
 
 ---
 
-## License
+## 📄 License
 
 Private project. All rights reserved.
+
+---
+
+<p align="center">
+  <strong>Sarthak AI</strong> · Built for Indian Farmers · Powered by LangGraph + Groq
+</p>

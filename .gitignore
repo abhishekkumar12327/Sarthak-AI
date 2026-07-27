@@ -2,5 +2,8 @@ venv/
 .env
 __pycache__/
 *.pyc
-backend/vectorstore/chroma_db/
+backend/vectorstore/
+vectorstore/
 node_modules/
+frontend/dist/
+dist/

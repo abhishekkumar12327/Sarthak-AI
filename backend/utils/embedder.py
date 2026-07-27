@@ -29,7 +29,6 @@ documents_collection = client.get_or_create_collection("documents")
 
 
 def load_and_embed_schemes():
-    """Load all schemes from JSON and embed them into ChromaDB."""
     schemes_path = os.path.join(BASE_DIR, "data", "schemes", "schemes.json")
     with open(schemes_path, "r", encoding="utf-8") as f:
         schemes = json.load(f)
@@ -37,7 +36,6 @@ def load_and_embed_schemes():
     for i, scheme in enumerate(schemes):
         eligibility = scheme.get("eligibility", {})
 
-        # Build a rich text representation that captures all searchable fields.
         text = f"""
         Scheme:{scheme['scheme_name']}
         Benefit:{scheme['benefit']}
@@ -52,15 +50,24 @@ def load_and_embed_schemes():
         Apply Online:{scheme.get('apply_online', '')}
         Apply Offline:{scheme.get('apply_offline', '')}
         """
-        schemes_collection.upsert(
-            documents=[text],
-            metadatas=[{
-                "scheme_name": scheme["scheme_name"],
-                "apply_online": scheme.get("apply_online", ""),
-                "apply_offline": scheme.get("apply_offline", "")
-            }],
-            ids=[f"scheme_{i}"]
-        )
+
+        states = eligibility.get("state", ["all"])
+        gender = eligibility.get("gender", "all").strip().lower()
+
+        for st in states:
+            normalized_st = st.strip().lower()
+            scheme_id = f"scheme_{i}_{normalized_st.replace(' ', '')}" if len(states) > 1 else f"scheme_{i}"
+            schemes_collection.upsert(
+                documents=[text],
+                metadatas=[{
+                    "scheme_name": scheme["scheme_name"],
+                    "apply_online": scheme.get("apply_online", ""),
+                    "apply_offline": scheme.get("apply_offline", ""),
+                    "state": normalized_st,
+                    "gender": gender
+                }],
+                ids=[scheme_id]
+            )
 
     print(f"[OK] {len(schemes)} Schemes embedded and stored in ChromaDB")
 

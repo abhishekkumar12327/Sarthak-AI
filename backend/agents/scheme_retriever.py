@@ -52,7 +52,7 @@ def scheme_retriever_agent(state: AgentState):
     search_query = f"{farmer_query} {' '.join(query_parts)}"
 
     # Now we search the database for the top 20 schemes that best match our phrase.
-    results = agentic_retrieve(search_query, n_results=20)
+    results = agentic_retrieve(search_query, n_results=20, farmer_profile=profile)
 
     # We take the names we found and get their full details from the database.
     scheme_names = results["schemes"]["names"]
