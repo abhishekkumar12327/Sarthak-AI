@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-groq
+langgraph
+chromadb
+sentence-transformers
+python-dotenv
+requests
+pydantic
+slowapi
+python-json-logger
+deep-translator
+langdetect
