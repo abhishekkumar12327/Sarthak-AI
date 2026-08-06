@@ -247,7 +247,7 @@ def health_check():
     # Verify ChromaDB access
     try:
         import chromadb
-        client = chromadb.PersistentClient(path="vectorstore/chroma-db")
+        client = chromadb.PersistentClient(path=os.path.join(os.path.dirname(os.path.abspath(__file__)), "vectorstore", "chroma-db"))
         collections = client.list_collections()
         health["checks"]["chromadb"] = {
             "status": "ok",

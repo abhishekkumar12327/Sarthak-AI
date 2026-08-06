@@ -6,6 +6,9 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, BASE_DIR)
 
 import chromadb
+import chromadb.utils.embedding_functions as ef
+from pathlib import Path
+ef.ONNXMiniLM_L6_V2.DOWNLOAD_PATH = Path(BASE_DIR) / "vectorstore" / "onnx_models" / ef.ONNXMiniLM_L6_V2.MODEL_NAME
 
 logger = logging.getLogger("farmer_copilot.retriever")
 

@@ -11,10 +11,13 @@ Run this once before starting the backend:
 import json
 import os
 import chromadb
+import chromadb.utils.embedding_functions as ef
+from pathlib import Path
 from sentence_transformers import SentenceTransformer
 
 # Resolve paths relative to the backend directory, not the current working directory.
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ef.ONNXMiniLM_L6_V2.DOWNLOAD_PATH = Path(BASE_DIR) / "vectorstore" / "onnx_models" / ef.ONNXMiniLM_L6_V2.MODEL_NAME
 
 # Loading the embedding model for text-to-vector conversion.
 model = SentenceTransformer("all-MiniLM-L6-v2")
